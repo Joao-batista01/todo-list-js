@@ -1,0 +1,120 @@
+*{
+    box-sizing: border-box;
+   
+}
+
+body{
+    font-family: 'Figtree',sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3f4f6
+;
+}
+
+.container{
+    width:100%;
+    max-width: 424px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      padding: 28px;
+
+}
+
+.container h1{
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #111827;
+    letter-spacing: 0.5px;
+
+}
+
+.input-area input {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s;
+    width: 250px;
+    background-color: white;
+}
+
+.input-area input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+}
+.input-area button{
+     padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #3b82f6;
+    color: white;
+     font-weight: 600;
+     transition: 0.2s;
+     margin-left: 12px;
+}
+
+.input-area button:hover {
+    background-color: #2563eb;
+    transform: translateY(-1px);
+}
+
+#counter {
+    font-size: 20px;
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+li button {
+  background: #ef4444;
+  color: white;
+
+  border: none;
+  padding: 6px 10px;
+
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 12px;
+
+  font-size: 14px;
+}
+
+li button:hover {
+  opacity: 0.8;
+}
+
+li:hover {
+  background: #e2e8f0;
+}
+
